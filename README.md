@@ -1,5 +1,7 @@
 # envparity
 
+[العربية](README.ar.md)
+
 **Your `.env` and `.env.example` drift apart. envparity catches it before a deploy does.**
 
 [![CI](https://github.com/mohamedkorsane/envparity/actions/workflows/ci.yml/badge.svg)](https://github.com/mohamedkorsane/envparity/actions/workflows/ci.yml)
